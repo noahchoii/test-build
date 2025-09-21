@@ -11,7 +11,7 @@ import { MenuTest } from "./components/Menu";
 import { CardTest } from "./components/Card";
 import { CheckboxTest } from "./components/Checkbox";
 import { CollapsibleTest } from "./components/Collapsible";
-// import { FieldTest } from "./components/Field";
+import { FieldTest } from "./components/Field";
 import { FlexTest } from "./components/Flex";
 import { GridTest } from "./components/Grid";
 import { TextInputTest } from "./components/TextInput";
@@ -52,7 +52,7 @@ function App() {
       <CardTest />
       <CheckboxTest />
       <CollapsibleTest />
-      {/* <FieldTest /> */}
+      <FieldTest />
       <FlexTest />
       <GridTest />
       <HStackTest />

@@ -12,8 +12,8 @@ importers:
         specifier: 1.0.0-beta.2
         version: 1.0.0-beta.2(@types/react@19.1.13)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
       '@vapor-ui/core':
-        specifier: ^0.6.0
-        version: 0.6.0(@types/react@19.1.13)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
+        specifier: file:/Users/goorm/Desktop/works/vapor-ui/packages/core/sadfsadf.tgz
+        version: file:../vapor-ui/packages/core/sadfsadf.tgz(@types/react@19.1.13)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
       '@vapor-ui/icons':
         specifier: ^0.4.0
         version: 0.4.0(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
@@ -618,8 +618,9 @@ packages:
     peerDependencies:
       '@vanilla-extract/css': ^1.0.0
 
-  '@vapor-ui/core@0.6.0':
-    resolution: {integrity: sha512-sz5Ra5fIqLHw5pi82bLcMBc3VtgSSf/mLyqwMesDpFyz/BUXN9YwwmJ9iUxEaLPIVuJIVoMPTakZcm0ohI4YJA==}
+  '@vapor-ui/core@file:../vapor-ui/packages/core/sadfsadf.tgz':
+    resolution: {integrity: sha512-NlALg5NJpBDYlwLf0vh+a1ZDO24YwmJrUIQHz7lSia+UgyjCLf53MvQaBwNmrVisjBjEd23pnPD6OmgHBns8IQ==, tarball: file:../vapor-ui/packages/core/sadfsadf.tgz}
+    version: 0.6.0
     peerDependencies:
       react: ^17.0.0 || ^18.0.0 || ^19.0.0
       react-dom: ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -1634,7 +1635,7 @@ snapshots:
     dependencies:
       '@vanilla-extract/css': 1.17.4
 
-  '@vapor-ui/core@0.6.0(@types/react@19.1.13)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)':
+  '@vapor-ui/core@file:../vapor-ui/packages/core/sadfsadf.tgz(@types/react@19.1.13)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)':
     dependencies:
       '@base-ui-components/react': 1.0.0-beta.2(@types/react@19.1.13)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
       '@base-ui-components/utils': 0.1.1(@types/react@19.1.13)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)

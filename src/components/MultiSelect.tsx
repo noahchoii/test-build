@@ -34,16 +34,14 @@ export const MultiSelectTest = () => {
             <ChevronDownOutlineIcon />
           </MultiSelect.TriggerIcon>
         </MultiSelect.Trigger>
-        <MultiSelect.Portal>
-          <MultiSelect.Content>
-            {fruits.map((fruit) => (
-              <MultiSelect.Item key={fruit.value} value={fruit.value}>
-                {fruit.label}
-                <MultiSelect.ItemIndicator>✓</MultiSelect.ItemIndicator>
-              </MultiSelect.Item>
-            ))}
-          </MultiSelect.Content>
-        </MultiSelect.Portal>
+        <MultiSelect.Content>
+          {fruits.map((fruit) => (
+            <MultiSelect.Item key={fruit.value} value={fruit.value}>
+              {fruit.label}
+              <MultiSelect.ItemIndicator>✓</MultiSelect.ItemIndicator>
+            </MultiSelect.Item>
+          ))}
+        </MultiSelect.Content>
       </MultiSelect.Root>
 
       {selectedValues.length > 0 && (
@@ -62,16 +60,14 @@ export const MultiSelectTest = () => {
             <ChevronDownOutlineIcon />
           </MultiSelect.TriggerIcon>
         </MultiSelect.Trigger>
-        <MultiSelect.Portal>
-          <MultiSelect.Content>
-            {fruits.map((fruit) => (
-              <MultiSelect.Item key={fruit.value} value={fruit.value}>
-                {fruit.label}
-                <MultiSelect.ItemIndicator>✓</MultiSelect.ItemIndicator>
-              </MultiSelect.Item>
-            ))}
-          </MultiSelect.Content>
-        </MultiSelect.Portal>
+        <MultiSelect.Content>
+          {fruits.map((fruit) => (
+            <MultiSelect.Item key={fruit.value} value={fruit.value}>
+              {fruit.label}
+              <MultiSelect.ItemIndicator>✓</MultiSelect.ItemIndicator>
+            </MultiSelect.Item>
+          ))}
+        </MultiSelect.Content>
       </MultiSelect.Root>
 
       <VStack gap="$50">

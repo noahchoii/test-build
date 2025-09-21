@@ -8,11 +8,10 @@ export const TooltipTest = () => {
       <HStack gap="$100">
         <Tooltip.Root>
           <Tooltip.Trigger render={<Button variant="outline" />}>Hover me</Tooltip.Trigger>
-          <Tooltip.Portal>
-            <Tooltip.Content>
-              <Text typography="body3">This is a helpful tooltip</Text>
-            </Tooltip.Content>
-          </Tooltip.Portal>
+
+          <Tooltip.Content>
+            <Text typography="body3">This is a helpful tooltip</Text>
+          </Tooltip.Content>
         </Tooltip.Root>
 
         <Tooltip.Root>
@@ -22,11 +21,10 @@ export const TooltipTest = () => {
               <Text>Info</Text>
             </HStack>
           </Tooltip.Trigger>
-          <Tooltip.Portal>
-            <Tooltip.Content>
-              <Text typography="body3">Click to view more information</Text>
-            </Tooltip.Content>
-          </Tooltip.Portal>
+
+          <Tooltip.Content>
+            <Text typography="body3">Click to view more information</Text>
+          </Tooltip.Content>
         </Tooltip.Root>
       </HStack>
 
@@ -36,33 +34,30 @@ export const TooltipTest = () => {
           <Tooltip.Trigger render={<IconButton aria-label="test" variant="outline" />}>
             <InfoCircleOutlineIcon />
           </Tooltip.Trigger>
-          <Tooltip.Portal>
-            <Tooltip.Content>
-              <Text typography="body3">Get help and information</Text>
-            </Tooltip.Content>
-          </Tooltip.Portal>
+
+          <Tooltip.Content>
+            <Text typography="body3">Get help and information</Text>
+          </Tooltip.Content>
         </Tooltip.Root>
 
         <Tooltip.Root>
           <Tooltip.Trigger render={<IconButton aria-label="test" variant="outline" />}>
             <SettingIcon />
           </Tooltip.Trigger>
-          <Tooltip.Portal>
-            <Tooltip.Content>
-              <Text typography="body3">Open settings panel</Text>
-            </Tooltip.Content>
-          </Tooltip.Portal>
+
+          <Tooltip.Content>
+            <Text typography="body3">Open settings panel</Text>
+          </Tooltip.Content>
         </Tooltip.Root>
 
         <Tooltip.Root>
           <Tooltip.Trigger render={<IconButton aria-label="test" color="danger" />}>
             <FileDeleteIcon />
           </Tooltip.Trigger>
-          <Tooltip.Portal>
-            <Tooltip.Content>
-              <Text typography="body3">Delete this item permanently</Text>
-            </Tooltip.Content>
-          </Tooltip.Portal>
+
+          <Tooltip.Content>
+            <Text typography="body3">Delete this item permanently</Text>
+          </Tooltip.Content>
         </Tooltip.Root>
       </HStack>
 
@@ -70,40 +65,36 @@ export const TooltipTest = () => {
       <VStack gap="$100" alignItems="center" style={{ padding: "$200" }}>
         <Tooltip.Root>
           <Tooltip.Trigger render={<Button variant="outline" size="sm" />}>Top</Tooltip.Trigger>
-          <Tooltip.Portal>
-            <Tooltip.Content>
-              <Text typography="body3">Tooltip on top</Text>
-            </Tooltip.Content>
-          </Tooltip.Portal>
+
+          <Tooltip.Content positionerProps={{ side: "top" }}>
+            <Text typography="body3">Tooltip on top</Text>
+          </Tooltip.Content>
         </Tooltip.Root>
 
         <HStack gap="$200" alignItems="center">
           <Tooltip.Root>
             <Tooltip.Trigger render={<Button variant="outline" size="sm" />}>Left</Tooltip.Trigger>
-            <Tooltip.Portal>
-              <Tooltip.Content>
-                <Text typography="body3">Tooltip on left</Text>
-              </Tooltip.Content>
-            </Tooltip.Portal>
+
+            <Tooltip.Content positionerProps={{ side: "left" }}>
+              <Text typography="body3">Tooltip on left</Text>
+            </Tooltip.Content>
           </Tooltip.Root>
 
           <Tooltip.Root>
             <Tooltip.Trigger render={<Button variant="outline" size="sm" />}>Right</Tooltip.Trigger>
-            <Tooltip.Portal>
-              <Tooltip.Content>
-                <Text typography="body3">Tooltip on right</Text>
-              </Tooltip.Content>
-            </Tooltip.Portal>
+
+            <Tooltip.Content positionerProps={{ side: "right" }}>
+              <Text typography="body3">Tooltip on right</Text>
+            </Tooltip.Content>
           </Tooltip.Root>
         </HStack>
 
         <Tooltip.Root>
           <Tooltip.Trigger render={<Button variant="outline" size="sm" />}>Bottom</Tooltip.Trigger>
-          <Tooltip.Portal>
-            <Tooltip.Content>
-              <Text typography="body3">Tooltip on bottom</Text>
-            </Tooltip.Content>
-          </Tooltip.Portal>
+
+          <Tooltip.Content positionerProps={{ side: "bottom" }}>
+            <Text typography="body3">Tooltip on bottom</Text>
+          </Tooltip.Content>
         </Tooltip.Root>
       </VStack>
 
@@ -115,62 +106,55 @@ export const TooltipTest = () => {
             <Text>Rich Tooltip</Text>
           </HStack>
         </Tooltip.Trigger>
-        <Tooltip.Portal>
-          <Tooltip.Content>
-            <VStack gap="$50" style={{ maxWidth: "200px" }}>
-              <Text typography="body3" style={{ fontWeight: "bold" }}>
-                Pro Tip
-              </Text>
-              <Text typography="body3">
-                You can use keyboard shortcuts to speed up your workflow. Press Ctrl+K to open the
-                command palette.
-              </Text>
-            </VStack>
-          </Tooltip.Content>
-        </Tooltip.Portal>
+
+        <Tooltip.Content>
+          <VStack gap="$50" style={{ maxWidth: "200px" }}>
+            <Text typography="body3" style={{ fontWeight: "bold" }}>
+              Pro Tip
+            </Text>
+            <Text typography="body3">
+              You can use keyboard shortcuts to speed up your workflow. Press Ctrl+K to open the
+              command palette.
+            </Text>
+          </VStack>
+        </Tooltip.Content>
       </Tooltip.Root>
 
       <Text typography="heading6">Disabled Element with Tooltip</Text>
       <Tooltip.Root>
         <Tooltip.Trigger render={<Button disabled />}>Disabled Button</Tooltip.Trigger>
-        <Tooltip.Portal>
-          <Tooltip.Content>
-            <Text typography="body3">
-              This button is disabled because you don't have permission
-            </Text>
-          </Tooltip.Content>
-        </Tooltip.Portal>
+
+        <Tooltip.Content>
+          <Text typography="body3">This button is disabled because you don't have permission</Text>
+        </Tooltip.Content>
       </Tooltip.Root>
 
       <Text typography="heading6">Tooltip Delay Examples</Text>
       <HStack gap="$100">
         <Tooltip.Root delay={100}>
           <Tooltip.Trigger render={<Button variant="outline" />}>Fast (100ms)</Tooltip.Trigger>
-          <Tooltip.Portal>
-            <Tooltip.Content>
-              <Text typography="body3">Fast appearing tooltip</Text>
-            </Tooltip.Content>
-          </Tooltip.Portal>
+
+          <Tooltip.Content>
+            <Text typography="body3">Fast appearing tooltip</Text>
+          </Tooltip.Content>
         </Tooltip.Root>
 
         <Tooltip.Root delay={1000}>
           <Tooltip.Trigger render={<Button variant="outline" />}>Slow (1000ms)</Tooltip.Trigger>
-          <Tooltip.Portal>
-            <Tooltip.Content>
-              <Text typography="body3">Slow appearing tooltip</Text>
-            </Tooltip.Content>
-          </Tooltip.Portal>
+
+          <Tooltip.Content>
+            <Text typography="body3">Slow appearing tooltip</Text>
+          </Tooltip.Content>
         </Tooltip.Root>
       </HStack>
 
       <Text typography="heading6">Always Visible Tooltip</Text>
       <Tooltip.Root open>
         <Tooltip.Trigger render={<Button variant="outline" />}>Always Visible</Tooltip.Trigger>
-        <Tooltip.Portal>
-          <Tooltip.Content>
-            <Text typography="body3">This tooltip is always shown</Text>
-          </Tooltip.Content>
-        </Tooltip.Portal>
+
+        <Tooltip.Content>
+          <Text typography="body3">This tooltip is always shown</Text>
+        </Tooltip.Content>
       </Tooltip.Root>
     </VStack>
   );

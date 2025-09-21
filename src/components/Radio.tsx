@@ -11,12 +11,7 @@ export const RadioTest = () => {
       <Text typography="heading6">Basic Radio Buttons</Text>
       <VStack gap="$50">
         <Text typography="body2">Option 1</Text>
-        <Radio.Root
-          name="basic-radio"
-          value="option1"
-          //   checked={selectedValue === "option1"}
-          onChange={() => setSelectedValue("option1")}
-        >
+        <Radio.Root name="basic-radio" value="option1" onChange={() => setSelectedValue("option1")}>
           <Radio.Indicator />
         </Radio.Root>
       </VStack>

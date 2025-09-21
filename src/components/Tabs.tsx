@@ -18,6 +18,7 @@ export const TabsTest = () => {
           <Tabs.Trigger value="tab3">
             <Text>Contact</Text>
           </Tabs.Trigger>
+          <Tabs.Indicator />
         </Tabs.List>
 
         <Tabs.Panel value="tab1">
@@ -159,6 +160,7 @@ export const TabsTest = () => {
               </Text>
             </HStack>
           </Tabs.Trigger>
+          <Tabs.Indicator />
         </Tabs.List>
 
         <Tabs.Panel value="inbox">
@@ -195,6 +197,7 @@ export const TabsTest = () => {
           <Tabs.Trigger value="enabled2">
             <Text>Enabled 2</Text>
           </Tabs.Trigger>
+          <Tabs.Indicator />
         </Tabs.List>
 
         <Tabs.Panel value="enabled1">

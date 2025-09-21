@@ -45,16 +45,15 @@ export const SelectTest = () => {
             <ChevronDownOutlineIcon />
           </Select.TriggerIcon>
         </Select.Trigger>
-        <Select.Portal>
-          <Select.Content>
-            {countries.map((country) => (
-              <Select.Item key={country.value} value={country.value}>
-                {country.label}
-                <Select.ItemIndicator>✓</Select.ItemIndicator>
-              </Select.Item>
-            ))}
-          </Select.Content>
-        </Select.Portal>
+
+        <Select.Content>
+          {countries.map((country) => (
+            <Select.Item key={country.value} value={country.value}>
+              {country.label}
+              <Select.ItemIndicator>✓</Select.ItemIndicator>
+            </Select.Item>
+          ))}
+        </Select.Content>
       </Select.Root>
 
       {selectedCountry && (
@@ -75,16 +74,15 @@ export const SelectTest = () => {
             <ChevronDownOutlineIcon />
           </Select.TriggerIcon>
         </Select.Trigger>
-        <Select.Portal>
-          <Select.Content>
-            {sizes.map((size) => (
-              <Select.Item key={size.value} value={size.value}>
-                {size.label}
-                <Select.ItemIndicator>✓</Select.ItemIndicator>
-              </Select.Item>
-            ))}
-          </Select.Content>
-        </Select.Portal>
+
+        <Select.Content>
+          {sizes.map((size) => (
+            <Select.Item key={size.value} value={size.value}>
+              {size.label}
+              <Select.ItemIndicator>✓</Select.ItemIndicator>
+            </Select.Item>
+          ))}
+        </Select.Content>
       </Select.Root>
 
       <Text typography="body3">
@@ -100,12 +98,11 @@ export const SelectTest = () => {
               <ChevronDownOutlineIcon />
             </Select.TriggerIcon>
           </Select.Trigger>
-          <Select.Portal>
-            <Select.Content>
-              <Select.Item value="sm1">Small Option 1</Select.Item>
-              <Select.Item value="sm2">Small Option 2</Select.Item>
-            </Select.Content>
-          </Select.Portal>
+
+          <Select.Content>
+            <Select.Item value="sm1">Small Option 1</Select.Item>
+            <Select.Item value="sm2">Small Option 2</Select.Item>
+          </Select.Content>
         </Select.Root>
 
         <Select.Root size="md" placeholder="Medium select">
@@ -115,12 +112,11 @@ export const SelectTest = () => {
               <ChevronDownOutlineIcon />
             </Select.TriggerIcon>
           </Select.Trigger>
-          <Select.Portal>
-            <Select.Content>
-              <Select.Item value="md1">Medium Option 1</Select.Item>
-              <Select.Item value="md2">Medium Option 2</Select.Item>
-            </Select.Content>
-          </Select.Portal>
+
+          <Select.Content>
+            <Select.Item value="md1">Medium Option 1</Select.Item>
+            <Select.Item value="md2">Medium Option 2</Select.Item>
+          </Select.Content>
         </Select.Root>
 
         <Select.Root size="lg" placeholder="Large select">
@@ -130,12 +126,11 @@ export const SelectTest = () => {
               <ChevronDownOutlineIcon />
             </Select.TriggerIcon>
           </Select.Trigger>
-          <Select.Portal>
-            <Select.Content>
-              <Select.Item value="lg1">Large Option 1</Select.Item>
-              <Select.Item value="lg2">Large Option 2</Select.Item>
-            </Select.Content>
-          </Select.Portal>
+
+          <Select.Content>
+            <Select.Item value="lg1">Large Option 1</Select.Item>
+            <Select.Item value="lg2">Large Option 2</Select.Item>
+          </Select.Content>
         </Select.Root>
       </VStack>
 
@@ -157,21 +152,20 @@ export const SelectTest = () => {
             <ChevronDownOutlineIcon />
           </Select.TriggerIcon>
         </Select.Trigger>
-        <Select.Portal>
-          <Select.Content>
-            <Select.Group>
-              <Select.GroupLabel>North America</Select.GroupLabel>
-              <Select.Item value="us-group">United States</Select.Item>
-              <Select.Item value="ca-group">Canada</Select.Item>
-            </Select.Group>
-            <Select.Separator />
-            <Select.Group>
-              <Select.GroupLabel>Europe</Select.GroupLabel>
-              <Select.Item value="uk-group">United Kingdom</Select.Item>
-              <Select.Item value="fr-group">France</Select.Item>
-            </Select.Group>
-          </Select.Content>
-        </Select.Portal>
+
+        <Select.Content>
+          <Select.Group>
+            <Select.GroupLabel>North America</Select.GroupLabel>
+            <Select.Item value="us-group">United States</Select.Item>
+            <Select.Item value="ca-group">Canada</Select.Item>
+          </Select.Group>
+          <Select.Separator />
+          <Select.Group>
+            <Select.GroupLabel>Europe</Select.GroupLabel>
+            <Select.Item value="uk-group">United Kingdom</Select.Item>
+            <Select.Item value="fr-group">France</Select.Item>
+          </Select.Group>
+        </Select.Content>
       </Select.Root>
     </VStack>
   );

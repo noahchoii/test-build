@@ -24,7 +24,7 @@ export const PopoverTest = () => {
                 This is a popover with some helpful information. Popovers are great for showing
                 additional context or actions without navigating away from the current page.
               </Text>
-              {/* <Popover.Close render={<Button size="sm" />}>Got it</Popover.Close> */}
+              <Popover.Close render={<Button size="sm" />}>Got it</Popover.Close>
             </VStack>
           </Popover.Content>
         </Popover.Portal>
@@ -59,10 +59,10 @@ export const PopoverTest = () => {
               </VStack>
 
               <HStack gap="$50" justifyContent="flex-end">
-                {/* <Popover.Close render={<Button variant="outline" size="sm" />}>
+                <Popover.Close render={<Button variant="outline" size="sm" />}>
                   Cancel
                 </Popover.Close>
-                <Popover.Close render={<Button size="sm" />}>Save</Popover.Close> */}
+                <Popover.Close render={<Button size="sm" />}>Save</Popover.Close>
               </HStack>
             </VStack>
           </Popover.Content>
@@ -74,8 +74,7 @@ export const PopoverTest = () => {
         <Popover.Root>
           <Popover.Trigger render={<Button variant="outline" size="sm" />}>Top</Popover.Trigger>
           <Popover.Portal>
-            {/* <Popover.Content side="top"> */}
-            <Popover.Content>
+            <Popover.Content positionerProps={{ side: "top" }}>
               <div style={{ padding: "$75" }}>
                 <Text typography="body3">Popover on top</Text>
               </div>
@@ -86,8 +85,7 @@ export const PopoverTest = () => {
         <Popover.Root>
           <Popover.Trigger render={<Button variant="outline" size="sm" />}>Right</Popover.Trigger>
           <Popover.Portal>
-            {/* <Popover.Content side="right"> */}
-            <Popover.Content>
+            <Popover.Content positionerProps={{ side: "right" }}>
               <div style={{ padding: "$75" }}>
                 <Text typography="body3">Popover on right</Text>
               </div>
@@ -98,8 +96,7 @@ export const PopoverTest = () => {
         <Popover.Root>
           <Popover.Trigger render={<Button variant="outline" size="sm" />}>Bottom</Popover.Trigger>
           <Popover.Portal>
-            {/* <Popover.Content side="bottom"> */}
-            <Popover.Content>
+            <Popover.Content positionerProps={{ side: "bottom" }}>
               <div style={{ padding: "$75" }}>
                 <Text typography="body3">Popover on bottom</Text>
               </div>
@@ -110,8 +107,7 @@ export const PopoverTest = () => {
         <Popover.Root>
           <Popover.Trigger render={<Button variant="outline" size="sm" />}>Left</Popover.Trigger>
           <Popover.Portal>
-            {/* <Popover.Content side="left"> */}
-            <Popover.Content>
+            <Popover.Content positionerProps={{ side: "left" }}>
               <div style={{ padding: "$75" }}>
                 <Text typography="body3">Popover on left</Text>
               </div>

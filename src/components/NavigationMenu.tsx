@@ -29,7 +29,7 @@ export const NavigationMenuTest = () => {
                 <ChevronDownOutlineIcon />
               </HStack>
             </NavigationMenu.Trigger>
-            <NavigationMenu.Content>
+            <NavigationMenu.Panel>
               <VStack gap="$50" padding="$100">
                 <NavigationMenu.Link href="#web-dev">
                   <Text>Web Development</Text>
@@ -41,7 +41,7 @@ export const NavigationMenuTest = () => {
                   <Text>Design Tools</Text>
                 </NavigationMenu.Link>
               </VStack>
-            </NavigationMenu.Content>
+            </NavigationMenu.Panel>
           </NavigationMenu.Item>
 
           <NavigationMenu.Item>
@@ -53,6 +53,8 @@ export const NavigationMenuTest = () => {
             </NavigationMenu.Trigger>
           </NavigationMenu.Item>
         </NavigationMenu.List>
+
+        <NavigationMenu.Content />
       </NavigationMenu.Root>
 
       <Text typography="heading6">Navigation Menu with Complex Content</Text>
@@ -65,7 +67,7 @@ export const NavigationMenuTest = () => {
                 <ChevronDownOutlineIcon />
               </HStack>
             </NavigationMenu.Trigger>
-            <NavigationMenu.Content>
+            <NavigationMenu.Panel>
               <div style={{ padding: "$150", minWidth: "400px" }}>
                 <VStack gap="$100">
                   <VStack gap="$50">
@@ -96,7 +98,7 @@ export const NavigationMenuTest = () => {
                   </VStack>
                 </VStack>
               </div>
-            </NavigationMenu.Content>
+            </NavigationMenu.Panel>
           </NavigationMenu.Item>
 
           <NavigationMenu.Item>
@@ -105,6 +107,7 @@ export const NavigationMenuTest = () => {
             </NavigationMenu.Link>
           </NavigationMenu.Item>
         </NavigationMenu.List>
+        <NavigationMenu.Content />
       </NavigationMenu.Root>
 
       <Text typography="heading6">Vertical Navigation Menu</Text>
@@ -127,7 +130,7 @@ export const NavigationMenuTest = () => {
                 <ChevronDownOutlineIcon />
               </HStack>
             </NavigationMenu.Trigger>
-            <NavigationMenu.Content>
+            <NavigationMenu.Panel>
               <VStack gap="$50" padding="$100">
                 <NavigationMenu.Link href="#sales">
                   <Text>Sales Report</Text>
@@ -136,7 +139,7 @@ export const NavigationMenuTest = () => {
                   <Text>Analytics</Text>
                 </NavigationMenu.Link>
               </VStack>
-            </NavigationMenu.Content>
+            </NavigationMenu.Panel>
           </NavigationMenu.Item>
 
           <NavigationMenu.Item>
@@ -148,6 +151,8 @@ export const NavigationMenuTest = () => {
             </NavigationMenu.Link>
           </NavigationMenu.Item>
         </NavigationMenu.List>
+
+        <NavigationMenu.Content />
       </NavigationMenu.Root>
     </VStack>
   );
