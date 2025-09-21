@@ -10,7 +10,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@base-ui-components/react": "1.0.0-beta.2",
     "@vapor-ui/core": "file:/Users/goorm/Desktop/works/vapor-ui/packages/core/sadfsadf.tgz",
     "@vapor-ui/icons": "^0.4.0",
     "react": "^19.1.1",

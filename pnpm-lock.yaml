@@ -8,9 +8,6 @@ importers:
 
   .:
     dependencies:
-      '@base-ui-components/react':
-        specifier: 1.0.0-beta.2
-        version: 1.0.0-beta.2(@types/react@19.1.13)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
       '@vapor-ui/core':
         specifier: file:/Users/goorm/Desktop/works/vapor-ui/packages/core/sadfsadf.tgz
         version: file:../vapor-ui/packages/core/sadfsadf.tgz(@types/react@19.1.13)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
